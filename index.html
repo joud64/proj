@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Pizza Peak</title>
+
+    <!-- ربط CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<b>Pizza Peak</b>
+
+<a href="#">الدعم</a>
+<a href="#">اتصل بنا</a>
+
+<hr>
+
+<h1>قائمة البيتزا</h1>
+
+<!-- بيتزا الخضار -->
+<h3>بيتزا الخضار</h3>
+<img src="https://images.unsplash.com/photo-1576458088443-04a19bb13da6?w=400"
+     width="300"
+     onclick="showDetails('veg')">
+
+<div id="veg" class="details">
+    <h2>بيتزا الخضار</h2>
+    <p>خضار طازجة، فلفل، زيتون</p>
+    <p>السعر: 25 ريال</p>
+    <button onclick="hideAll()">إغلاق</button>
+</div>
+
+<!-- بيتزا مارغريتا -->
+<h3>بيتزا مارغريتا</h3>
+<img src="https://images.unsplash.com/photo-1598023696416-0193a0bcd302?w=400"
+     width="300"
+     onclick="showDetails('mar')">
+
+<div id="mar" class="details">
+    <h2>بيتزا مارغريتا</h2>
+    <p>صلصة طماطم + جبن موزاريلا</p>
+    <p>السعر: 20 ريال</p>
+    <button onclick="hideAll()">إغلاق</button>
+</div>
+
+<!-- الخلفية (Overlay) -->
+<div id="overlay" onclick="hideAll()"></div>
+
+<hr>
+
+<p>شكراً لزيارتكم Pizza Peak</p>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>

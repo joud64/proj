@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+b {
+    font-size: 28px;
+    color: #ff9800;
+    display: block;
+    margin: 20px 0;
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+    padding: 8px 12px;
+    background: #333;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: #ff9800;
+    color: #000;
+}
+
+h1 {
+    margin-top: 20px;
+    color: #ffcc80;
+}
+
+h3 {
+    color: #ffa726;
+    margin-top: 30px;
+}
+
+img {
+    border-radius: 12px;
+    margin: 10px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    cursor: pointer;
+}
+
+p {
+    font-size: 16px;
+    color: #ddd;
+}
+
+hr {
+    border: 1px solid #333;
+    margin: 20px 0;
+}
+
+/* تفاصيل البيتزا */
+.details {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #222;
+    padding: 20px;
+    border-radius: 12px;
+    z-index: 10;
+    width: 300px;
+}
+
+/* الخلفية */
+#overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    z-index: 5;
+}
